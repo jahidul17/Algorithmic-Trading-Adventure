@@ -13,7 +13,7 @@ Finally, the project evaluates the trading performance by calculating overall **
 
 1. **Clone the repository**
     ```bash
-    [git clone https://github.com/jahidul17/Halal_Mart](https://github.com/jahidul17/Algorithmic-Trading-Adventure.git)
+    git clone https://github.com/jahidul17/Algorithmic-Trading-Adventure.git
     cd Algorithmic-Trading-Adventure
     ```
 
